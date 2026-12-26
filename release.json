@@ -1,9 +1,9 @@
 {
     "packageName":  "com.slh.velokey",
-    "versionCode":  18,
-    "versionName":  "1.0.4",
-    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.4",
-    "sizeBytes":  84170210,
-    "sha256":  "bf0dc9a62a115a9dcf9054f28401238618e6ffab3a18369dfbb84324e507e70c",
-    "notes":  "Performance and experience: icon-based tools, keyboard resizing, organized settings, background update notifications and rendering improvements."
+    "versionCode":  19,
+    "versionName":  "1.0.5",
+    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.5",
+    "sizeBytes":  48623502,
+    "sha256":  "7e8f428d612f319701d28f5eda5e1518545d867a2c9f29d3e9458ee3131819c4",
+    "notes":  "Smart typing, redesigned settings, resumable background downloads, faster delete and local correction."
 }
