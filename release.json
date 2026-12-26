@@ -1,9 +1,9 @@
 {
     "packageName":  "com.slh.velokey",
-    "versionCode":  17,
-    "versionName":  "1.0.3",
-    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.3",
-    "sizeBytes":  90527330,
-    "sha256":  "6980b14e1737da950d9f101f7fea844cab240d499c85a112a3e3347d95a06dfd",
-    "notes":  "Official update channel: automatic checks, release details, download progress and user-approved installation."
+    "versionCode":  18,
+    "versionName":  "1.0.4",
+    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.4",
+    "sizeBytes":  84170210,
+    "sha256":  "bf0dc9a62a115a9dcf9054f28401238618e6ffab3a18369dfbb84324e507e70c",
+    "notes":  "Performance and experience: icon-based tools, keyboard resizing, organized settings, background update notifications and rendering improvements."
 }
