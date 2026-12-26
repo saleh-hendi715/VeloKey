@@ -1,9 +1,9 @@
 {
     "packageName":  "com.slh.velokey",
-    "versionCode":  19,
-    "versionName":  "1.0.5",
-    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.5",
-    "sizeBytes":  48623502,
-    "sha256":  "7e8f428d612f319701d28f5eda5e1518545d867a2c9f29d3e9458ee3131819c4",
-    "notes":  "Smart typing, redesigned settings, resumable background downloads, faster delete and local correction."
+    "versionCode":  20,
+    "versionName":  "1.0.6",
+    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.6",
+    "sizeBytes":  48629422,
+    "sha256":  "8bb4afb3328093e1fe3f9be36c6a7c3b85e1615a90a19f6a7cf08478ab120650",
+    "notes":  "Unified premium settings, native theme previews, searchable sections, and hierarchical navigation."
 }
