@@ -1,7 +1,9 @@
 {
-  "packageName": "com.slh.velokey",
-  "versionCode": 16,
-  "versionName": "1.0.2",
-  "releasePage": "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.2",
-  "notes": "الإصدار الرسمي 1.0.2 — 40 ثيمًا، لوحة إيموجيات موسعة وتحسينات المظهر والكتابة."
+    "packageName":  "com.slh.velokey",
+    "versionCode":  17,
+    "versionName":  "1.0.3",
+    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.3",
+    "sizeBytes":  90527330,
+    "sha256":  "6980b14e1737da950d9f101f7fea844cab240d499c85a112a3e3347d95a06dfd",
+    "notes":  "Official update channel: automatic checks, release details, download progress and user-approved installation."
 }
