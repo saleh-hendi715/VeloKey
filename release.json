@@ -1,9 +1,9 @@
 {
     "packageName":  "com.slh.velokey",
-    "versionCode":  20,
-    "versionName":  "1.0.6",
-    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.6",
-    "sizeBytes":  48629422,
-    "sha256":  "8bb4afb3328093e1fe3f9be36c6a7c3b85e1615a90a19f6a7cf08478ab120650",
-    "notes":  "Unified premium settings, native theme previews, searchable sections, and hierarchical navigation."
+    "versionCode":  21,
+    "versionName":  "1.0.7",
+    "releasePage":  "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.7",
+    "sizeBytes":  48642498,
+    "sha256":  "bf4ffebebcd667d61295cccc5cd9da5e8b6371447bd1dd01cc92a85732f60237",
+    "notes":  "SmartDelta support, persistent updates, install-ready notifications, offline verification and secure APK reconstruction."
 }
