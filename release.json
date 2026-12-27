@@ -1,19 +1,35 @@
 {
   "packageName": "com.slh.velokey",
-  "versionCode": 22,
-  "versionName": "1.0.8",
-  "releasePage": "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.8",
-  "sizeBytes": 48643726,
-  "sha256": "098fa3ea25d43a2f5d21c44992c238e6370a754849ca57be8164791d8ee65be8",
-  "notes": "Hyper Performance: ordered overlapping taps, edge touch tolerance, stable gesture handling, cached key drawing and latest-only background suggestions. SmartDelta verification release.",
+  "versionCode": 24,
+  "versionName": "1.0.10",
+  "releasePage": "https://github.com/saleh-hendi715/VeloKey/releases/tag/v1.0.10",
+  "sizeBytes": 48643762,
+  "sha256": "0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9",
+  "notes": "SmartDelta verification test. No feature or typing engine changes from 1.0.9.",
   "deltas": [
+    {
+      "baseCode": 23,
+      "baseSha256": "2fa85fd3545e4e324713e97582bfbce46587bb2cc4e046eda0752ba4fec2a0b5",
+      "targetSha256": "0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9",
+      "asset": "delta-2fa85fd3545e4e324713e97582bfbce46587bb2cc4e046eda0752ba4fec2a0b5-0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9.vdk",
+      "sizeBytes": 1631099,
+      "sha256": "8dd104b7aca5c4daf166698a173f1e21df7420ae43740e2d91a11f15f807a665"
+    },
+    {
+      "baseCode": 22,
+      "baseSha256": "098fa3ea25d43a2f5d21c44992c238e6370a754849ca57be8164791d8ee65be8",
+      "targetSha256": "0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9",
+      "asset": "delta-098fa3ea25d43a2f5d21c44992c238e6370a754849ca57be8164791d8ee65be8-0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9.vdk",
+      "sizeBytes": 1647458,
+      "sha256": "f046295e7a6c13f7fed41755e1ce3616a2a82a947451ca22a9fae98d4a63dbe6"
+    },
     {
       "baseCode": 21,
       "baseSha256": "bf4ffebebcd667d61295cccc5cd9da5e8b6371447bd1dd01cc92a85732f60237",
-      "targetSha256": "098fa3ea25d43a2f5d21c44992c238e6370a754849ca57be8164791d8ee65be8",
-      "asset": "delta-bf4ffebebcd667d61295cccc5cd9da5e8b6371447bd1dd01cc92a85732f60237-098fa3ea25d43a2f5d21c44992c238e6370a754849ca57be8164791d8ee65be8.vdk",
-      "sizeBytes": 1648165,
-      "sha256": "d14483b6da4295ff95f299efa7ece594d61a59d080ef42ca708b24dfb213da52"
+      "targetSha256": "0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9",
+      "asset": "delta-bf4ffebebcd667d61295cccc5cd9da5e8b6371447bd1dd01cc92a85732f60237-0a196dfcf7c1e8f19e12162ee439061ddfa6aafe54a8d2f0b61dfeb4a42872f9.vdk",
+      "sizeBytes": 1648136,
+      "sha256": "ed79bf2ee485fa67d8cecfc20f7411ccf1d3f77dbe4e0aa2da0fbdfde64a3ecc"
     }
   ]
 }
